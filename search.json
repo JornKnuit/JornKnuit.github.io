@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Description of research vision"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\n\n\n\nLandscape-scale forest cover shapes the complexity of seed-dispersal networks in regenerating forest fragments.\n\n\nTimmers, R., Côrtes, M. C., van Kuijk, M., Canassa, G. G., Staneke, R., Rosin, F. S. O., van Hooff, M. P. J., Knuit, J. J. H., Pires, M. M., & Soons, M. B.  Biological conservation, 309, 1-11. Article 1113122. DOI\n\n\n\n2025"
+  },
+  {
+    "objectID": "JornKnuit.github.io/cv.html",
+    "href": "JornKnuit.github.io/cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "About this site"
+  },
+  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV",
@@ -35,6 +56,13 @@
     "text": "As a small kid I spent hours and hours in the garden of our neighbours. To me, it was a semi-natural paradise where I could find all the tiny bugs my heart desired. From woodlice to butterflies, and from bees to lady bugs. This fascination with the natural world eventually led me to Utrecht University, where I obtained my BSc in biology and MSc in environmental biology. During my studies, the idea of pursueing a PhD had been there almost from the start. I realised how much I enjoy deep-diving into a topic, which is what I get to do now on a daily basis. What I did not expect was that the topic of my research would be linked to agriculture. Looking back, this may actually not be a very surprising turn of events. I grew up in a small village in the clay polders of West-Brabant, and worked at a farm for nearly 10 years. The combination of my research interests and hands-on experience in the agricultural sector eventually led to my decision to pursue a PhD focused on biodiversity in regenerative agricultural systems.\n\n\n\n\n\nWhen I get asked - by farmers, colleagues, or friends - what regenerative agriculture is, I still struggle to answer this question. Even after visiting over 25 farms working towards more regenerative management. For me, being regenerative is about the outcomes that are achieved, not about the practices a farmers applies. Even though I struggle to define it, I see that regenerative agriculture is a promising way forward. That is why I am motivated to hopefully show that regenerative agriculture can contribute to conserving and restoring biodiversity, while channeling my inner child once again catching bugs. Not in my neighbours’ garden, but in agricultural fields which give hope for a better future for farmers and nature."
   },
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Start of 2026 field season!\n\n\n\nFieldwork\n\n\n\n\n\n\n\n\n\n\n\nJun 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWhy regenerative agriculture? Why biodiversity? Why a PhD?\n\n\n\nPersonal & PhD Life\n\n\n\n\n\n\n\n\n\n\n\nJun 5, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
     "title": "Jorn Knuit",
@@ -49,24 +77,10 @@
     "text": "Latest posts"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "JornKnuit.github.io/index.html",
+    "href": "JornKnuit.github.io/index.html",
+    "title": "Jorn Knuit",
     "section": "",
-    "text": "Description of research vision"
-  },
-  {
-    "objectID": "research.html#publications",
-    "href": "research.html#publications",
-    "title": "Research",
-    "section": "Publications",
-    "text": "Publications\n\n\n\n\nLandscape-scale forest cover shapes the complexity of seed-dispersal networks in regenerating forest fragments.\n\n\nTimmers, R., Côrtes, M. C., van Kuijk, M., Canassa, G. G., Staneke, R., Rosin, F. S. O., van Hooff, M. P. J., Knuit, J. J. H., Pires, M. M., & Soons, M. B.  Biological conservation, 309, 1-11. Article 1113122. DOI\n\n\n\n2025"
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Start of 2026 field season!\n\n\n\nFieldwork\n\n\n\n\n\n\n\n\n\n\n\nJun 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWhy regenerative agriculture? Why biodiversity? Why a PhD?\n\n\n\nPersonal & PhD Life\n\n\n\n\n\n\n\n\n\n\n\nJun 5, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Jorn Knuit\n\n\n  \n  \n  \n  \n  \n 🦋 \n\n\n j.j.h.knuit@uu.nl\n\nPhD Candidate in Biodiversity Responses to Regenerative Agriculture\nCopernicus Institute, Utrecht University\n\n\nAbout me\n\nI’m a PhD candidate based in Utrecht, at the Copernicus Institute of Sustainable Development. Here, I work on quantifying and understanding responses of aboveground biodiversity to regenerative agriculture. My PhD project is part of ReGeNL, a transdisciplinary programme aiming to aid in the transition towards a futureproof agricultural sector in the Netherlands. I am supervised by Prof. dr. Merel Soons, Dr. Jerry van Dijk, and Dr. Sietze Norder, and work in close collaboration with a large team of researchers from Dutch universities and research institutes."
   }
 ]
